@@ -1,0 +1,18 @@
+{
+  "name": "遥测助手",
+  "short_name": "遥测助手",
+  "description": "通过 USB OTG 串口实时监控机器人遥测数据",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0D1117",
+  "theme_color": "#0D1117",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect width='512' height='512' rx='128' fill='%230D1117'/><circle cx='256' cy='256' r='192' stroke='%2358A6FF' stroke-width='24' fill='none'/><circle cx='256' cy='256' r='48' fill='%23F97316'/><line x1='256' y1='64' x2='256' y2='160' stroke='%2358A6FF' stroke-width='24'/><line x1='256' y1='352' x2='256' y2='448' stroke='%2358A6FF' stroke-width='24'/><line x1='64' y1='256' x2='160' y2='256' stroke='%2358A6FF' stroke-width='24'/><line x1='352' y1='256' x2='448' y2='256' stroke='%2358A6FF' stroke-width='24'/><circle cx='256' cy='256' r='96' stroke='%23F97316' stroke-width='16' stroke-dasharray='32 24' fill='none'/></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
